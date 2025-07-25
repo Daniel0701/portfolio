@@ -124,6 +124,31 @@ footer {
     text-decoration: underline;
 }
 
+.with-profile {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+}
+
+.intro-text {
+    flex: 1 1 60%;
+}
+
+.profile-pic {
+    flex: 1 1 30%;
+    display: flex;
+    justify-content: center;
+}
+
+.profile-pic img {
+    max-width: 150px;
+    border-radius: 50%;
+    border: 3px solid #ccc;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+
 .about-section {
     background-color: #ffffff;
     border: 1px solid #ccc;
@@ -184,14 +209,20 @@ footer {
 
 .project-media {
     flex: 1 1 50%;
-    min-height: 250px;
-    max-height: 300px;
-    overflow: hidden;
     display: flex;
-    align-items: center;
     justify-content: center;
+    align-items: center;
     padding: 10px;
     box-sizing: border-box;
+    text-align: center;
+}
+
+.project-media img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    max-height: 300px;
+    border-radius: 6px;
 }
 
 .project-media img,
@@ -239,7 +270,7 @@ footer {
     background-color: #ffffff;
     border: 1px solid #ccc;
     border-radius: 6px;
-    padding: 30px;
+    padding: 20px 30px;
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
     text-align: center;
 }
