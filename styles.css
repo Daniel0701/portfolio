@@ -169,17 +169,22 @@ footer {
 .about-images {
     display: flex;
     justify-content: center;
-    gap: 1rem;
-    margin-top: 1rem;
+    gap: 3rem;
+    margin-top: 1.5rem;
     flex-wrap: wrap;
 }
 
 .about-images img {
-    width: auto;
-    height: auto;
+    width: 150px;
+    height: 215px;
     border-radius: 8px;
-    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
     object-fit: cover;
+    transition: transform 0.2s ease;
+}
+
+.about-images img:hover {
+    transform: scale(1.05);
 }
 
 .project-image {
