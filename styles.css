@@ -171,7 +171,7 @@ footer {
     justify-content: center;
     gap: 5rem;
     margin-top: 1.5rem;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
 }
 
 .about-images img {
