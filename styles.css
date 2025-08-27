@@ -169,7 +169,7 @@ footer {
 .about-images {
     display: flex;
     justify-content: center;
-    gap: 16rem;
+    gap: 5rem;
     margin-top: 1.5rem;
     flex-wrap: wrap;
 }
