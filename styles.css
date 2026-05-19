@@ -377,3 +377,164 @@ footer {
 .email-link a:hover {
     text-decoration: underline;
 }
+/* ── CTA buttons on index ── */
+.cta-links {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 24px;
+}
+
+.cta-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #1b263b;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: background-color 0.2s ease;
+}
+
+.cta-btn:hover {
+    background-color: #2e3f5c;
+}
+
+.cta-secondary {
+    background-color: transparent;
+    color: #1b263b;
+    border: 2px solid #1b263b;
+}
+
+.cta-secondary:hover {
+    background-color: #1b263b;
+    color: #fff;
+}
+
+/* ── Skills section on index ── */
+.skills-section {
+    background-color: #ffffff;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 24px 30px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.skills-section h3 {
+    margin-top: 0;
+    margin-bottom: 16px;
+    font-size: 1.15rem;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px;
+}
+
+.skill-group {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.skill-label {
+    font-weight: 600;
+    color: #1b263b;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* ── Tab bar on projects page ── */
+.projects-page {
+    background-color: #ffffff;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 0;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+.tab-bar {
+    display: flex;
+    border-bottom: 2px solid #e0e0e0;
+    background-color: #f9f9f9;
+}
+
+.tab-btn {
+    flex: 1;
+    padding: 14px 0;
+    text-align: center;
+    border: none;
+    background: none;
+    font-family: 'Lexend', Arial, sans-serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #777;
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+    margin-bottom: -2px;
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.tab-btn:hover {
+    color: #1b263b;
+}
+
+.tab-btn.active {
+    color: #1b263b;
+    border-bottom-color: #1b263b;
+}
+
+.tab-content {
+    display: none;
+    padding: 24px;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+/* Remove double borders since project-flex cards are now inside .projects-page */
+.projects-page .project-flex {
+    margin-bottom: 24px;
+}
+
+.projects-page .project-flex:last-child {
+    margin-bottom: 0;
+}
+
+/* ── Resume download button ── */
+.resume-download-section {
+    text-align: center;
+    padding: 20px;
+    background-color: #ffffff;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.resume-download-btn {
+    display: inline-block;
+    padding: 12px 28px;
+    background-color: #1b263b;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: background-color 0.2s ease;
+}
+
+.resume-download-btn:hover {
+    background-color: #2e3f5c;
+}
+
+/* Full-width project text (no media column) */
+.project-text.full-width {
+    flex: 1 1 100%;
+}

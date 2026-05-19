@@ -13,182 +13,137 @@
     <header></header>
 
     <main>
-        <section>
-            <h2>Games</h2>
-            
-            <div class="project-flex">
-                <div class="project-text">
-                    <h3>Drenched</h3>
-                    <p><strong>Description:</strong>
-                    Drenched is a 3D exploration adventure where a burned-out artist, Brie, becomes a fish. 
-                    Switch between two characters, and traverse two mirrored worlds to uncover her story. 
-                    Splash puddles on the surface and blow bubbles underwater to explore, solve puzzles, and reconnect her past and present.
-                    </p>
-
-                    <p><strong>My Experience:</strong>
-                    My time as a Gameplay Engineer on Drenched has been immensely fruitful! I took ownership of a huge chunk of
-                    gameplay engineering, namely the fish movement controller, a camera controller (using Cinemachine and manual code),
-                    and the bubble mechanics that make up a half of the overall puzzle system. I also had the opportunity to work on the save system
-                    a bit, but mostly focused on gameplay engineering. This project really gave me an insight on how some crucial engineering works
-                    within systems and games: I went through 6+ iterations of the fish movement controller, which really made me integrate myself into
-                    the development process of a digital product. Towards the end of development I took a hand in production, and solved too many
-                    bugs that I can't count!
-                    </p>
-
-                    <p><strong>Link:</strong> <a href="https://store.steampowered.com/app/4597820/DRENCHED/" target="_blank">Wishlist on Steam now!</a></p>
-                </div>
-
-                <div class="project-media">
-                    <!-- No media yet -->
-                </div>
+        <section class="projects-page">
+            <div class="tab-bar">
+                <button class="tab-btn active" data-tab="software">Software</button>
+                <button class="tab-btn" data-tab="games">Games</button>
             </div>
 
-            <div class="project-flex">
-                <div class="project-text">
-                    <h3>The Wind and The Wisp</h3>
-                    <p><strong>Description:</strong> The Wind and the Wisp is a 3D, alt control adventure game about
-                        blowing into the microphone.
-                        Through the combination of traditional input methods and blowing into the microphone, control
-                        the Wisp,
-                        a little white ghost with a red ribbon, and the Wind, a non-corporeal petal breeze, on their
-                        journey to repair a mysterious broken garden.
-                        The pair adventure and collect flowers that have unique mechanics that can be activated by the
-                        blowing mechanic and use them to repair the broken garden one flower at a time.</p>
-                    <p><strong>My Experience:</strong> Working on The Wind and the Wisp was an extremely fun and
-                        nourishing experience!
-                        As an engineer, I mainly dabbled gameplay engineering/programming as well as UI engineering.
-                        I was responsible for early prototyping of the wind systems and how it interacted with the Wisp,
-                        and later helped create the UI hierarchy and systems, as well as the doors in the garden.
-                        Later on in development, I was able to familiarize myself with the save system as I debugged and
-                        helped polish the game.</p>
-                    <p><strong>Link:</strong> <a href="https://www.thewindandthewisp.com/home" target="_blank">Our
-                            Website!</a></p>
-                </div>
-                <div class="project-media">
-                    <div class="video-wrapper">
-                        <iframe src="https://www.youtube.com/embed/5V1ACXEmYOY?si=-I1jOarHyLXKgKUy"
-                            title="The Wind and The Wisp Trailer" frameborder="0"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                            allowfullscreen loading="lazy"></iframe>
+            <!-- SOFTWARE TAB -->
+            <div class="tab-content active" id="tab-software">
+
+                <div class="project-flex">
+                    <div class="project-text full-width">
+                        <h3>Outreach Tool</h3>
+                        <ul>
+                            <li>Built a <strong>PDF parsing pipeline</strong> using <strong>Python</strong> and <strong>pdfplumber</strong> to extract structured contact information from LinkedIn profile exports.</li>
+                            <li>Developed an automated outreach workflow using <strong>Python SMTP</strong> libraries to send up to <strong>500 personalized emails daily</strong>.</li>
+                            <li>Designed preprocessing utilities for duplicate detection, data cleaning, and email personalization to improve deliverability and outreach quality.</li>
+                            <li>Deployed automation service on <strong>AWS Lambda</strong>, implementing serverless architecture handling <strong>10K+ emails/month</strong> with cron scheduling.</li>
+                            <li>Optimized <strong>PostgreSQL</strong> contact lookup performance using trigram indexing and search optimization strategies to accelerate fuzzy matching queries.</li>
+                        </ul>
+                        <p><em>Note: This tool adheres to Google's guidelines and is designed for professional, research-oriented outreach.</em></p>
+                        <p><strong>Link:</strong> <a href="https://github.com/Daniel0701/outreach-tool" target="_blank">GitHub Repository</a></p>
                     </div>
                 </div>
-            </div>
 
-            <div class="project-flex">
-                <div class="project-text">
-                    <h3>Into The Stars</h3>
-                    <p><strong>Description:</strong> Into The Stars is a short, narrative-driven platformer game
-                        developed using Unity.
-                        The game combines diverse mechanics, challenging traps, and innovative movement features, all
-                        wrapped in a cohesive story that can be completed in 5-10 minutes.
-                        Inspired by games like Downwell, Geometry Dash, and N++, we aimed to deliver a polished
-                        experience that balances gameplay and storytelling.</p>
-                    <p><strong>My Experience:</strong> This game was one I made with my friends for the AWS Game Jam! I
-                        was responsible for the level
-                        designs, the different traps, and a little bit of scripting.
-                        It was a great experience to work with my friends and create a game in such a short time frame,
-                        and I learned a lot about rapid prototyping and iteration.
-                        For this game, we went for a simple visual implementation, and mostly aimed to create a short
-                        and fun experience.</p>
-                    <p><strong>Link:</strong> <a href="https://devpost.com/software/thinkingofaname"
-                            target="_blank">Game Jam Page!</a></p>
-                </div>
-                <div class="project-media">
-                    <div class="video-wrapper">
-                        <iframe src="https://www.youtube.com/embed/H__1Rl-YptU?si=penxc94atPUJ0tFo"
-                            title="Into the Stars Gameplay Trailer" frameborder="0"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                            allowfullscreen loading="lazy"></iframe>
+                <div class="project-flex">
+                    <div class="project-text full-width">
+                        <h3>Schedule Travel Planner</h3>
+                        <ul>
+                            <li>Developed multithreaded concurrent desktop and web-based travel planner using <strong>Java</strong> with <strong>SQL</strong> backend for persistent data storage.</li>
+                            <li>Implemented <strong>concurrency and multithreading</strong> handling multiple user schedules in real-time for high system performance and reliability.</li>
+                            <li>Built responsive frontend with <strong>HTML</strong>, <strong>CSS</strong> and <strong>JavaScript</strong> managing routes and trip details with interactive <strong>Google Maps</strong> integration.</li>
+                            <li>Designed <strong>PostgreSQL</strong> database schema with normalized tables storing travel itineraries, optimizing queries with indexing for retrieval.</li>
+                            <li>Deployed Dockerized backend services on <strong>AWS EC2</strong> with <strong>CI/CD pipelines</strong> automating production deployment workflows.</li>
+                            <li>Implemented <strong>Redis</strong> caching layer for frequently accessed itineraries, reducing database load by <strong>70%</strong> for improved response time.</li>
+                        </ul>
                     </div>
                 </div>
+
             </div>
 
-            <div class="project-flex">
-                <div class="project-text">
-                    <h3>Cards of Heart</h3>
-                    <p><strong>Description:</strong> Join Amalia on her journey to confront her inner Shadows!
-                        Complete errands for town residents, build your deck, face Shadows in gripping card battles,
-                        and uncover Amalia’s memories in this cozy, narrative-driven, deck-building RPG.</p>
-                    <p><strong>My Experience:</strong> Cards of Heart was one of the first games I worked on, and it was
-                        an incredible learning
-                        experience for me!
-                        I designed quests and engineered the quest system as well in this, mostly creating fun side
-                        quests for the player to complete.
-                        This project was a great introduction to game development, and definitely inspired me to
-                        continue with this career path. I'm also super proud of this game for being nominated for the
-                        Best Student Game award at 2025 IGF!</p>
-                    <p><strong>Link:</strong> <a href="https://store.steampowered.com/app/3111140/Cards_of_Heart/"
-                            target="_blank">Our Steam Page!</a>
-                    </p>
-                </div>
-                <div class="project-media">
-                    <img src="images/coh-image.jpg" alt="Cards of Heart Screenshot">
-                </div>
-            </div>
+            <!-- GAMES TAB -->
+            <div class="tab-content" id="tab-games">
 
-        </section>
-
-
-        <section>
-            <h2>Personal Projects</h2>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <h3>Outreach Tool</h3>
-                    <p>
-                        <strong>Description: </strong>
-                        A Python-based automation tool for parsing PDFs and sending emails using Gmail's SMTP library.
-                    </p>
-                    <p>
-                        <strong>My Experience: </strong>
-                        I built an AI-powered outreach system for Appraise AI that generates personalized emails at scale. 
-                        The core of the system was a pipeline that extracts structured information from user profiles and feeds that context into an LLM (Google Bard API) 
-                        to generate tailored messaging. One of the main challenges was ensuring the outputs actually felt relevant, which pushed me to think carefully 
-                        about how to structure and inject context into the model. I found that organizing inputs into clean, structured fields led to much more consistent 
-                        and high-quality generations compared to passing unstructured text. I also designed the system to handle different input formats and built supporting 
-                        utilities to normalize and process that data, so the pipeline stayed flexible and reliable. A key takeaway for me was that the hard part of building 
-                        AI-powered products isn’t just calling a model—it’s managing context effectively. If I were to extend this further, I’d focus on adding persistent memory 
-                        (e.g., storing user interactions and preferences) so the system could improve personalization over time rather than treating each request as stateless.
-                    </p>
-
-                    <p>
-                        Note: <i>This tool is <b>NOT</b> a spam bot. It is designed to assist with professional outreach, research and development,
-                         and to support informed decision-making within our company. This tool makes sure to adhere by Google's botting guidelines as well.</i>
-                    </p>
-
-                    <p>
-                        <strong>Link: </strong><a href="https://github.com/Daniel0701/outreach-tool"
-                            target="_blank">Outreach Tool
-                            Github Repository</a>
-                    </p>
+                <div class="project-flex">
+                    <div class="project-text">
+                        <h3>Drenched</h3>
+                        <p><strong>Description:</strong>
+                            A 3D exploration adventure where burned-out artist Brie becomes a fish.
+                            Switch between two characters and traverse two mirrored worlds - splashing puddles on the surface, blowing bubbles underwater -
+                            to solve puzzles and reconnect her past and present.
+                        </p>
+                        <p><strong>My Role:</strong>
+                            Gameplay Engineer - owned the fish movement controller (6+ iterations), a Cinemachine + manual camera controller,
+                            and the bubble mechanics that drive half the puzzle system. Also contributed to the save system and led bug fixing toward ship.
+                        </p>
+                        <p><strong>Link:</strong> <a href="https://store.steampowered.com/app/4597820/DRENCHED/" target="_blank">Wishlist on Steam!</a></p>
+                    </div>
+                    <div class="project-media">
+                        <div class="video-wrapper">
+                            <iframe src="https://www.youtube.com/embed/6y98bcgg6Nw?si=5sDUW13gidMaHLo9" 
+                            title="YouTube video player" 
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                            referrerpolicy="strict-origin-when-cross-origin" 
+                            allowfullscreen>
+                            </iframe>
+                        </div>
+                    </div>
                 </div>
 
-                <div class="project-card">
-                    <h3>ReguVision Tool</h3>
-                    <p>
-                        <strong>Description: </strong>
-                        A web-based tool for visualizing different FRPs (faciliated regulatory pathways) that the FDA
-                        uses in order to regulate and authorize medicine.
-                        This tool encompasses a dynamic and interactable graph visualization, as well as a paired search
-                        function for a full user experience.
-                    </p>
-                    <p>
-                        <strong>My Experience: </strong>
-                        I built a web-based system for exploring FDA regulatory pathways, focused on helping users navigate complex approval processes in a more intuitive way. 
-                        The core product combines an interactive graph visualization with a search layer, allowing users to move between high-level structures and specific 
-                        pathways seamlessly. A big part of the challenge was structuring messy, domain-specific data into a format that could be both visualized and queried 
-                        effectively. I experimented with different data models and visualization techniques to find what made the information most understandable and useful 
-                        from a user’s perspective. I also explored using tools like Perplexity to gather and validate drug-related data, which made me think more about how AI 
-                        systems can assist in retrieving and synthesizing complex information—even if it wasn’t directly integrated into the product. One key takeaway was how 
-                        important it is to present the right information at the right time. 
-                    </p>
+                <div class="project-flex">
+                    <div class="project-text">
+                        <h3>The Wind and The Wisp</h3>
+                        <p><strong>Description:</strong>
+                            A 3D alt-control adventure game where you blow into the microphone to control the Wisp and the Wind
+                            on a journey to repair a mysterious broken garden.
+                        </p>
+                        <p><strong>My Role:</strong>
+                            Gameplay and UI Engineer - prototyped the wind systems and their interaction with the Wisp,
+                            built the UI hierarchy, and debugged and polished the save system near ship.
+                        </p>
+                        <p><strong>Link:</strong> <a href="https://www.thewindandthewisp.com/home" target="_blank">Our Website!</a></p>
+                    </div>
+                    <div class="project-media">
+                        <div class="video-wrapper">
+                            <iframe src="https://www.youtube.com/embed/5V1ACXEmYOY?si=-I1jOarHyLXKgKUy"
+                                title="The Wind and The Wisp Trailer" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                allowfullscreen loading="lazy"></iframe>
+                        </div>
+                    </div>
+                </div>
 
-                    <p>
-                        Awards: 2025 USC Undergraduate Symposium Digital Technology 2nd Prize
-                    </p>
+                <div class="project-flex">
+                    <div class="project-text">
+                        <h3>Cards of Heart</h3>
+                        <p><strong>Description:</strong>
+                            A cozy, narrative-driven deck-building RPG. Join Amalia as she confronts her inner Shadows -
+                            complete errands, build your deck, and face card battles to uncover her memories.
+                        </p>
+                        <p><strong>My Role:</strong>
+                            Designed and engineered the quest system, creating side quests for players to complete.
+                            One of my first game projects, and a formative one - proud to see it nominated for Best Student Game at IGF 2025.
+                        </p>
+                        <p><strong>Link:</strong> <a href="https://store.steampowered.com/app/3111140/Cards_of_Heart/" target="_blank">Steam Page</a></p>
+                    </div>
+                    <div class="project-media">
+                        <img src="images/coh-image.jpg" alt="Cards of Heart Screenshot">
+                    </div>
+                </div>
 
-                    <p>
-                        <strong>Link: </strong>Currently a work in progress...
-                    </p>
+                <div class="project-flex">
+                    <div class="project-text">
+                        <h3>Into The Stars</h3>
+                        <p><strong>Description:</strong>
+                            A short narrative-driven platformer built in Unity for the AWS Game Jam.
+                            Inspired by Downwell, Geometry Dash, and N++ - completable in 5–10 minutes.
+                        </p>
+                        <p><strong>My Role:</strong>
+                            Designed levels and traps, and handled light scripting. A great exercise in rapid prototyping with friends under a tight deadline.
+                        </p>
+                        <p><strong>Link:</strong> <a href="https://devpost.com/software/thinkingofaname" target="_blank">Game Jam Page</a></p>
+                    </div>
+                    <div class="project-media">
+                        <div class="video-wrapper">
+                            <iframe src="https://www.youtube.com/embed/H__1Rl-YptU?si=penxc94atPUJ0tFo"
+                                title="Into the Stars Gameplay Trailer" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                allowfullscreen loading="lazy"></iframe>
+                        </div>
+                    </div>
                 </div>
 
             </div>
@@ -196,6 +151,17 @@
     </main>
 
     <footer></footer>
+
+    <script>
+        document.querySelectorAll('.tab-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+                document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+                btn.classList.add('active');
+                document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+            });
+        });
+    </script>
 </body>
 
 </html>
