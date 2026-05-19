@@ -1,11 +1,16 @@
+/* Base */
 body {
     font-family: 'Lexend', Arial, sans-serif;
     margin: 0;
     font-size: 15px;
-    background-color: #f5f5f5;
+    background-color: #0d1b2a;
     color: #1b263b;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
+/* Header */
 header {
     background-color: #1b263b;
     color: white;
@@ -35,6 +40,7 @@ header h1 a {
     transition: color 0.3s ease;
 }
 
+/* Nav */
 nav {
     display: flex;
     gap: 20px;
@@ -52,12 +58,17 @@ nav a:hover {
     color: #a0c4ff;
 }
 
+/* Main */
 main {
     max-width: 1000px;
     margin: 40px auto;
     padding: 0 20px;
+    flex: 1;
+    width: 100%;
+    box-sizing: border-box;
 }
 
+/* Sections */
 section {
     background-color: white;
     border: 1px solid #ccc;
@@ -67,6 +78,7 @@ section {
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
 }
 
+/* Projects Grid */
 .projects-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -74,6 +86,7 @@ section {
     margin-top: 20px;
 }
 
+/* Project Cards */
 .project-card {
     border: 1px solid #ddd;
     border-radius: 6px;
@@ -90,6 +103,7 @@ section {
     margin-top: 0;
 }
 
+/* Footer */
 footer {
     background-color: #1b263b;
     color: white;
@@ -105,6 +119,7 @@ footer {
     padding: 0 20px;
 }
 
+/* Intro */
 .intro-section {
     background-color: #ffffff;
     border: 1px solid #ccc;
@@ -120,7 +135,7 @@ footer {
     font-weight: 500;
 }
 
-.intro-section a:hover {
+.intro-section a:not(.cta-btn):hover {
     text-decoration: underline;
 }
 
@@ -150,6 +165,7 @@ footer {
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
 
+/* About */
 .about-section {
     background-color: #ffffff;
     border: 1px solid #ccc;
@@ -168,6 +184,7 @@ footer {
     font-size: 1.25rem;
 }
 
+/* Resume Embed */
 .resume-container {
     display: flex;
     justify-content: space-between;
@@ -198,6 +215,7 @@ footer {
     overflow: hidden;
 }
 
+/* About Images */
 .about-images {
     display: flex;
     justify-content: center;
@@ -219,6 +237,7 @@ footer {
     transform: scale(1.05);
 }
 
+/* Project Image */
 .project-image {
     width: 100%;
     height: auto;
@@ -242,6 +261,7 @@ footer {
     color: #003eaa;
 }
 
+/* Project Flex */
 .project-flex {
     display: flex;
     flex-wrap: wrap;
@@ -288,6 +308,7 @@ footer {
     object-fit: cover;
 }
 
+/* Responsive */
 @media (max-width: 768px) {
     .project-flex {
         flex-direction: column;
@@ -303,6 +324,7 @@ footer {
     }
 }
 
+/* Video */
 .video-wrapper {
     position: relative;
     width: 100%;
@@ -321,6 +343,7 @@ footer {
     border: 0;
 }
 
+/* Contact */
 .contact-section {
     background-color: #ffffff;
     border: 1px solid #ccc;
@@ -377,7 +400,7 @@ footer {
 .email-link a:hover {
     text-decoration: underline;
 }
-/* ── CTA buttons on index ── */
+
 .cta-links {
     display: flex;
     gap: 12px;
@@ -385,6 +408,7 @@ footer {
     margin-top: 24px;
 }
 
+/* CTA Button */
 .cta-btn {
     display: inline-block;
     padding: 10px 20px;
@@ -394,7 +418,8 @@ footer {
     border-radius: 6px;
     font-weight: 600;
     font-size: 0.9rem;
-    transition: background-color 0.2s ease;
+    transition: background-color 0.2s ease, color 0.2s ease;
+    text-decoration: none !important;
 }
 
 .cta-btn:hover {
@@ -412,7 +437,7 @@ footer {
     color: #fff;
 }
 
-/* ── Skills section on index ── */
+/* Skills */
 .skills-section {
     background-color: #ffffff;
     border: 1px solid #ccc;
@@ -449,7 +474,7 @@ footer {
     letter-spacing: 0.05em;
 }
 
-/* ── Tab bar on projects page ── */
+/* Projects Page Tabs */
 .projects-page {
     background-color: #ffffff;
     border: 1px solid #ccc;
@@ -499,7 +524,6 @@ footer {
     display: block;
 }
 
-/* Remove double borders since project-flex cards are now inside .projects-page */
 .projects-page .project-flex {
     margin-bottom: 24px;
 }
@@ -508,7 +532,7 @@ footer {
     margin-bottom: 0;
 }
 
-/* ── Resume download button ── */
+/* Resume Download */
 .resume-download-section {
     text-align: center;
     padding: 20px;
@@ -527,14 +551,15 @@ footer {
     border-radius: 6px;
     font-weight: 600;
     font-size: 1rem;
-    transition: background-color 0.2s ease;
+    transition: background-color 0.2s ease, color 0.2s ease;
+    text-decoration: none !important;
 }
 
 .resume-download-btn:hover {
     background-color: #2e3f5c;
 }
 
-/* Full-width project text (no media column) */
+/* Utilities */
 .project-text.full-width {
     flex: 1 1 100%;
 }
