@@ -15,7 +15,7 @@
     <title>Daniel He - Work</title>
     <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
     <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css?v=20260918g" />
     <script src="scripts/inject.js" defer></script>
 </head>
 
@@ -23,90 +23,80 @@
     <header></header>
 
     <main>
-        <section>
-            <h2>Work Experience</h2>
+        <section class="work-page">
+            <header class="work-intro">
+                <p class="eyebrow">Work Experience</p>
+                <h2>Industry and research work across test automation, backend systems, AI-assisted products, and data visualization.</h2>
+            </header>
 
-            <div class="project-flex">
-                <div class="project-text">
-                    <h3>VetsEZ</h3>
-                    <p><strong>Role:</strong> Developer Intern | June 2026 – Present</p>
-
-                    <p><strong>Description:</strong>
-                        Supported the QA and automation team by expanding automated test coverage and validating APIs across releases.
-                    </p>
-
-                    <p><strong>My Experience:</strong></p>
-                    <ul>
-                        <li>Wrote and executed automated test suites in <strong>Python</strong>, covering <strong>50+ test cases</strong> across numerous features.</li>
-
-                        <li>Tested <strong>RESTful API</strong> endpoints using <strong>Postman</strong> to verify functionality and catch defects before deployment.</li>
-
-                        <li>Collaborated cross-functionally within <strong>Agile/Scrum</strong> workflows, using <strong>Jira</strong> to track and prioritize QA and automation tasks.</li>
-
-                        <li>Ran automated tests through <strong>CI/CD</strong> pipelines triggered by code commits and deployments, maintaining consistent test coverage across releases.</li>
+            <div class="experience-timeline">
+                <article class="experience-card experience-current" id="vetsez">
+                    <span class="timeline-marker" aria-hidden="true"></span>
+                    <div class="experience-topline">
+                        <div>
+                            <p class="experience-company">VetsEZ</p>
+                            <h3>Developer Intern</h3>
+                        </div>
+                        <div class="experience-meta">
+                            <span class="status-badge">Current</span>
+                            <time datetime="2026-06">Jun 2026–Present</time>
+                        </div>
+                    </div>
+                    <p class="experience-summary">Supporting the QA and automation team by expanding automated coverage and validating APIs across releases.</p>
+                    <ul class="impact-list">
+                        <li><strong>Expanded coverage</strong><span>Wrote and executed Python suites covering 50+ test cases across multiple features.</span></li>
+                        <li><strong>Validated releases</strong><span>Tested REST API behavior with Postman to catch defects before deployment.</span></li>
+                        <li><strong>Automated delivery</strong><span>Ran validation through commit- and deployment-triggered CI/CD pipelines within an Agile team.</span></li>
                     </ul>
-                </div>
-            </div>
+                    <ul class="tech-list" aria-label="Technologies used"><li>Python</li><li>REST APIs</li><li>Postman</li><li>CI/CD</li><li>Kubernetes</li><li>PowerShell</li><li>Jira</li></ul>
+                </article>
 
-            <div class="project-flex">
-                <div class="project-text">
-                    <h3>Appraise AI</h3>
-                    <p><strong>Role:</strong> Software Engineer Intern | Summer 2025</p>
-
-                    <p><strong>Description:</strong>
-                        Built AI-assisted appraisal report workflows and real-time data integration tools.
-                    </p>
-
-                    <p><strong>My Experience:</strong></p>
-                    <ul>
-                        <li>Engineered AI-assisted appraisal report workflows using a custom AI model, <strong>TypeScript</strong>, <strong>Next.js</strong>, and <strong>Supabase</strong>, improving report generation speed and modularity.</li>
-
-                        <li>Integrated <strong>Google Maps API</strong> to incorporate real-time satellite imagery, enhancing report accuracy and usability for <strong>5K+ monthly users</strong>.</li>
-
-                        <li>Designed secure backend services using <strong>Supabase RPC</strong> functions for efficient data retrieval with role-based access control mechanisms.</li>
-
-                        <li>Implemented <strong>RESTful APIs</strong> in <strong>Node.js</strong> supporting AI-assisted report workflows, handling <strong>5K+ requests daily</strong> while optimizing latency.</li>
-
-                        <li>Integrated <strong>PostgreSQL</strong> databases for storing report metadata, optimizing SQL queries with btree indexing and reducing retrieval time by <strong>50%</strong>.</li>
+                <article class="experience-card" id="appraise-ai">
+                    <span class="timeline-marker" aria-hidden="true"></span>
+                    <div class="experience-topline">
+                        <div>
+                            <p class="experience-company">Appraise AI</p>
+                            <h3>Software Engineer Intern</h3>
+                        </div>
+                        <div class="experience-meta"><time datetime="2025-06">Summer 2025</time></div>
+                    </div>
+                    <p class="experience-summary">Built AI-assisted appraisal workflows and production data integrations for a product serving 5K+ monthly users.</p>
+                    <ul class="impact-list">
+                        <li><strong>Built the workflow</strong><span>Engineered modular report-generation features with TypeScript, Next.js, and Supabase.</span></li>
+                        <li><strong>Connected live data</strong><span>Integrated Google Maps imagery and Node.js APIs handling 5K+ requests each day.</span></li>
+                        <li><strong>Improved retrieval</strong><span>Designed role-aware Supabase RPC services and indexed PostgreSQL queries, reducing retrieval time by 50%.</span></li>
                     </ul>
+                    <div class="experience-footer">
+                        <ul class="tech-list" aria-label="Technologies used"><li>TypeScript</li><li>Next.js</li><li>Node.js</li><li>Express</li><li>Supabase</li><li>PostgreSQL</li><li>AWS RDS</li><li>PowerShell</li></ul>
+                        <a class="text-link" href="https://myreaa.vercel.app/" target="_blank" rel="noopener noreferrer">Visit product <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
 
-                    <p><strong>Link:</strong> <a href="https://myreaa.vercel.app/" target="_blank" rel="noopener noreferrer">Appraise AI Website!</a></p>
-                </div>
-            </div>
-
-            <div class="project-flex">
-                <div class="project-text">
-                    <h3>USC ReguVision Lab</h3>
-                    <p><strong>Role:</strong> Student Researcher | January 2025 – January 2026</p>
-
-                    <p><strong>Description:</strong>
-                        Research lab focused on regulatory science and building tools for visualizing FDA drug approval pathways.
-                    </p>
-
-                    <p><strong>My Experience:</strong></p>
-                    <ul>
-                        <li>Built an interactive web platform for filtering real-time FRP-approved drug data using <strong>Node.js</strong> and <strong>React</strong> for modern frontend development.</li>
-
-                        <li>Developed a map-based visualization tool with clickable stations, enabling intuitive exploration of regulatory pathways and timeline datasets.</li>
-
-                        <li>Implemented <strong>Firebase Authentication</strong> with protected routes and encrypted credential storage for secure user access across multiple sessions.</li>
-
-                        <li>Created a <strong>Python</strong>-based AI data pipeline using the <strong>Perplexity API</strong> to automate extraction and structuring of FDA data from public sources.</li>
-
-                        <li>Deployed the web application on <strong>AWS EC2</strong> with <strong>Docker</strong> containers, implementing <strong>CI/CD</strong> pipelines to automate production deployments.</li>
-
-                        <li>Integrated <strong>PostgreSQL</strong> for storing drug approval metadata, optimizing SQL queries with partial indexing and reducing latency by <strong>45%</strong>.</li>
+                <article class="experience-card" id="reguvision">
+                    <span class="timeline-marker" aria-hidden="true"></span>
+                    <div class="experience-topline">
+                        <div>
+                            <p class="experience-company">USC ReguVision Lab</p>
+                            <h3>Student Researcher</h3>
+                        </div>
+                        <div class="experience-meta"><time datetime="2025-01">Jan 2025–Jan 2026</time></div>
+                    </div>
+                    <p class="experience-summary">Created tools for exploring FDA drug-approval pathways and turning public regulatory information into structured data.</p>
+                    <ul class="impact-list">
+                        <li><strong>Visualized pathways</strong><span>Built a React and Node.js platform with interactive stations, filters, and regulatory timelines.</span></li>
+                        <li><strong>Automated research</strong><span>Created a Python and Perplexity API pipeline to extract and structure FDA data.</span></li>
+                        <li><strong>Shipped securely</strong><span>Added Firebase Authentication and deployed the PostgreSQL-backed application with Docker and AWS EC2.</span></li>
                     </ul>
-
-                    <p><strong>Award:</strong> 2nd Prize, USC Undergraduate Symposium (Digital Technology Track)</p>
-
-                    <p><strong>Article:</strong>
-                        <a href="https://sc-ctsi.org/news/sc-ctsi-regulatory-science-student-research-team-presents-translational-science-focused-poster-at-annual-meetings"
-                            target="_blank" rel="noopener noreferrer">Read more about our research!</a>
-                    </p>
-                </div>
+                    <aside class="award-callout">
+                        <span class="award-icon" aria-hidden="true">✦</span>
+                        <div><strong>2nd Prize</strong><span>USC Undergraduate Symposium · Digital Technology Track</span></div>
+                    </aside>
+                    <div class="experience-footer">
+                        <ul class="tech-list" aria-label="Technologies used"><li>React</li><li>Node.js</li><li>Python</li><li>PostgreSQL</li><li>AWS</li><li>Docker</li></ul>
+                        <a class="text-link" href="https://sc-ctsi.org/news/sc-ctsi-regulatory-science-student-research-team-presents-translational-science-focused-poster-at-annual-meetings" target="_blank" rel="noopener noreferrer">Read the article <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
             </div>
-
         </section>
     </main>
 

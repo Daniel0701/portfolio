@@ -18,7 +18,7 @@
     <title>Daniel He</title>
     <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
     <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css?v=20260918e" />
     <script src="scripts/inject.js" defer></script>
 </head>
 
@@ -26,31 +26,61 @@
     <header></header>
 
     <main>
-        <section class="intro-section with-profile">
+        <section class="intro-section with-profile hero-section">
             <div class="intro-text">
-                <h2>Hi, I'm Daniel He</h2>
-                <p>
-                    I'm a software engineer passionate about building scalable systems that are both powerful and user-friendly.
-                    I specialize in systems and tools engineering - creating the infrastructure that supports products and user experiences.
-                </p>
-                <p>
-                    I'm currently pursuing a B.S. and M.S. in Computer Science at USC, with a focus on AI, systems, and backend engineering.
-                    On the side, I also do game development - I find the creative and technical challenges equally rewarding.
-                </p>
-                <p>
-                    Feel free to explore my <a href="work.html">work experience</a>, <a href="projects.html">projects</a>,
-                    or <a href="contact.html">get in touch</a>.
+                <p class="eyebrow">Software Engineer · USC Computer Science</p>
+                <h2>I build reliable systems that turn complex workflows into useful products.</h2>
+                <p class="hero-copy">
+                    My work spans backend engineering, automation, AI-assisted applications, and developer tools.
+                    I also build games, where technical systems and creative problem-solving meet.
                 </p>
                 
                 <div class="cta-links">
                     <a href="files/Daniel He Resume.pdf" target="_blank" rel="noopener noreferrer" class="cta-btn">View Resume</a>
-                    <a href="files/Daniel He Resume.pdf" download class="cta-btn">Download Resume</a>
+                    <a href="projects.html" class="cta-btn cta-secondary">Explore Projects</a>
                 </div>
                 
             </div>
 
             <div class="profile-pic">
                 <img src="images/daniel-he-pfp.jpeg" alt="Daniel He" />
+            </div>
+        </section>
+
+        <section class="featured-section" aria-labelledby="featured-title">
+            <div class="section-heading">
+                <h2 id="featured-title">Selected work</h2>
+                <p>A few places where I have built, shipped, and learned.</p>
+            </div>
+
+            <div class="signal-field">
+                <a class="signal-card signal-code" href="projects.html#discord-notion-bot">
+                    <span class="signal-type">Automation · QA</span>
+                    <span class="signal-title">Discord–Notion QA Bot</span>
+                    <span class="signal-proof">8 production workflows · 18 automated tests</span>
+                    <span class="signal-link">View project <span aria-hidden="true">↗</span></span>
+                </a>
+
+                <a class="signal-card signal-work" href="work.html#vetsez">
+                    <span class="signal-type">Industry · Experience</span>
+                    <span class="signal-title">VetsEZ</span>
+                    <span class="signal-proof">Python test automation across 50+ cases</span>
+                    <span class="signal-link">View experience <span aria-hidden="true">↗</span></span>
+                </a>
+
+                <a class="signal-card signal-game" href="projects.html#drenched">
+                    <span class="signal-type">Game Dev · Production</span>
+                    <span class="signal-title">Drenched</span>
+                    <span class="signal-proof">Movement, camera, and core puzzle mechanics</span>
+                    <span class="signal-link">View project <span aria-hidden="true">↗</span></span>
+                </a>
+
+                <a class="signal-card signal-product" href="work.html#appraise-ai">
+                    <span class="signal-type">Full Stack · Experience</span>
+                    <span class="signal-title">Appraise AI</span>
+                    <span class="signal-proof">AI-assisted workflows serving 5K+ monthly users</span>
+                    <span class="signal-link">View experience <span aria-hidden="true">↗</span></span>
+                </a>
             </div>
         </section>
     </main>
