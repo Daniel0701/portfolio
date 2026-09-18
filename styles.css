@@ -3,6 +3,12 @@ html {
     scrollbar-gutter: stable;
 }
 
+:focus-visible {
+    outline: 3px solid #4f8fe8;
+    outline-offset: 4px;
+    border-radius: 3px;
+}
+
 /* Base */
 body {
     font-family: 'Lexend', Arial, sans-serif;
@@ -382,6 +388,17 @@ footer {
     margin-top: 24px;
 }
 
+.cta-links .cta-btn {
+    width: 180px;
+    height: 44px;
+    box-sizing: border-box;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    text-align: center;
+}
+
 /* CTA Button */
 .cta-btn {
     display: inline-block;
@@ -489,6 +506,12 @@ footer {
     border-bottom-color: #1b263b;
 }
 
+.tab-btn:focus-visible {
+    position: relative;
+    z-index: 1;
+    outline-offset: -4px;
+}
+
 .tab-content {
     display: none;
     padding: 24px;
@@ -536,4 +559,15 @@ footer {
 /* Utilities */
 .project-text.full-width {
     flex: 1 1 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
 }

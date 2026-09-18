@@ -3,7 +3,17 @@
 
 <head>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Software and game development projects by Daniel He, including automation tools, cloud applications, and published games." />
+    <meta name="theme-color" content="#1b263b" />
+    <meta property="og:title" content="Projects | Daniel He" />
+    <meta property="og:description" content="Explore Daniel He's software, automation, cloud, and game development projects." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://daniel0701.github.io/portfolio/images/daniel-he-pfp.jpeg" />
+    <meta property="og:image:alt" content="Portrait of Daniel He" />
+    <meta name="twitter:card" content="summary" />
     <title>Daniel He - Projects</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
     <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
     <script src="scripts/inject.js" defer></script>
@@ -14,13 +24,15 @@
 
     <main>
         <section class="projects-page">
-            <div class="tab-bar">
-                <button class="tab-btn active" data-tab="software">Software</button>
-                <button class="tab-btn" data-tab="games">Games</button>
+            <div class="tab-bar" role="tablist" aria-label="Project categories">
+                <button class="tab-btn active" id="tab-button-software" type="button" role="tab"
+                    aria-selected="true" aria-controls="tab-software" tabindex="0" data-tab="software">Software</button>
+                <button class="tab-btn" id="tab-button-games" type="button" role="tab"
+                    aria-selected="false" aria-controls="tab-games" tabindex="-1" data-tab="games">Games</button>
             </div>
 
             <!-- SOFTWARE TAB -->
-            <div class="tab-content active" id="tab-software">
+            <div class="tab-content active" id="tab-software" role="tabpanel" aria-labelledby="tab-button-software">
 
                 <div class="project-flex">
                     <div class="project-text full-width">
@@ -40,7 +52,7 @@
                         <p><em>Note: This tool adheres to Google's guidelines and is designed for professional, research-oriented outreach.</em></p>
 
                         <p><strong>Link:</strong> 
-                            <a href="https://github.com/Daniel0701/outreach-tool" target="_blank">GitHub Repository</a>
+                            <a href="https://github.com/Daniel0701/outreach-tool" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
                         </p>
                     </div>
                 </div>
@@ -67,7 +79,7 @@
             </div>
 
             <!-- GAMES TAB -->
-            <div class="tab-content" id="tab-games">
+            <div class="tab-content" id="tab-games" role="tabpanel" aria-labelledby="tab-button-games" hidden>
 
                 <div class="project-flex">
                     <div class="project-text">
@@ -81,7 +93,7 @@
                             Gameplay Engineer - owned the fish movement controller (6+ iterations), a Cinemachine + manual camera controller,
                             and the bubble mechanics that drive half the puzzle system. Also contributed to production and a ton of fixing.
                         </p>
-                        <p><strong>Link:</strong> <a href="https://store.steampowered.com/app/4597820/DRENCHED/" target="_blank">Wishlist on Steam!</a></p>
+                        <p><strong>Link:</strong> <a href="https://store.steampowered.com/app/4597820/DRENCHED/" target="_blank" rel="noopener noreferrer">Wishlist on Steam!</a></p>
                     </div>
                     <div class="project-media">
                         <div class="video-wrapper">
@@ -107,7 +119,7 @@
                             Gameplay and UI Engineer - prototyped the wind systems and their interaction with the Wisp,
                             built the UI hierarchy, and debugged and polished the save system.
                         </p>
-                        <p><strong>Link:</strong> <a href="https://www.thewindandthewisp.com/home" target="_blank">Our Website!</a></p>
+                        <p><strong>Link:</strong> <a href="https://www.thewindandthewisp.com/home" target="_blank" rel="noopener noreferrer">Our Website!</a></p>
                     </div>
                     <div class="project-media">
                         <div class="video-wrapper">
@@ -130,7 +142,7 @@
                             Designed and engineered the quest system, creating side quests for players to complete.
                             One of my first game projects, and a very fun one - proud to see it nominated for Best Student Game at IGF 2025.
                         </p>
-                        <p><strong>Link:</strong> <a href="https://store.steampowered.com/app/3111140/Cards_of_Heart/" target="_blank">Steam Page</a></p>
+                        <p><strong>Link:</strong> <a href="https://store.steampowered.com/app/3111140/Cards_of_Heart/" target="_blank" rel="noopener noreferrer">Steam Page</a></p>
                     </div>
                     <div class="project-media">
                         <img src="images/coh-image.jpg" alt="Cards of Heart Screenshot">
@@ -148,7 +160,7 @@
                             Designed side quests and handled light scripting. A great game jam project with friends, mostly focused on mechanics
                             and level design.
                         </p>
-                        <p><strong>Link:</strong> <a href="https://devpost.com/software/thinkingofaname" target="_blank">Game Jam Page</a></p>
+                        <p><strong>Link:</strong> <a href="https://devpost.com/software/thinkingofaname" target="_blank" rel="noopener noreferrer">Game Jam Page</a></p>
                     </div>
                     <div class="project-media">
                         <div class="video-wrapper">
@@ -168,12 +180,37 @@
     <script src="scripts/bg.js"></script>
 
     <script>
-        document.querySelectorAll('.tab-btn').forEach(btn => {
-            btn.addEventListener('click', () => {
-                document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-                document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
-                btn.classList.add('active');
-                document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+        const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
+
+        function activateTab(tab, moveFocus = false) {
+            tabs.forEach(item => {
+                const selected = item === tab;
+                const panel = document.getElementById(item.getAttribute('aria-controls'));
+
+                item.classList.toggle('active', selected);
+                item.setAttribute('aria-selected', String(selected));
+                item.tabIndex = selected ? 0 : -1;
+                panel.classList.toggle('active', selected);
+                panel.hidden = !selected;
+            });
+
+            if (moveFocus) tab.focus();
+        }
+
+        tabs.forEach((tab, index) => {
+            tab.addEventListener('click', () => activateTab(tab));
+            tab.addEventListener('keydown', event => {
+                let nextIndex;
+
+                if (event.key === 'ArrowRight') nextIndex = (index + 1) % tabs.length;
+                if (event.key === 'ArrowLeft') nextIndex = (index - 1 + tabs.length) % tabs.length;
+                if (event.key === 'Home') nextIndex = 0;
+                if (event.key === 'End') nextIndex = tabs.length - 1;
+
+                if (nextIndex !== undefined) {
+                    event.preventDefault();
+                    activateTab(tabs[nextIndex], true);
+                }
             });
         });
     </script>

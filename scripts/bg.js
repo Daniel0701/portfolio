@@ -51,5 +51,7 @@
 
     window.addEventListener('resize', resize);
 
-    setInterval(draw, 42);
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        setInterval(draw, 42);
+    }
 })();
