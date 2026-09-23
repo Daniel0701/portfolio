@@ -35,39 +35,39 @@
             <div class="tab-content active" id="tab-software" role="tabpanel" aria-labelledby="tab-button-software">
                 <article class="case-study" id="discord-notion-bot">
                     <div class="case-study-intro">
-                        <p class="eyebrow">Automation · API Integration</p>
-                        <h3>Discord–Notion QA Bug Bot</h3>
-                        <p class="case-study-lede">A serverless Discord workflow that turns QA reports into structured Notion tasks while protecting the tracker from duplicates, invalid updates, and unauthorized changes.</p>
+                        <p class="eyebrow">Automation · Production Operations</p>
+                        <h3>Discord–Notion QA &amp; Production Bot</h3>
+                        <p class="case-study-lede">A serverless Discord operations bot that manages QA bugs in Notion, publishes prioritized reports, and automates weekly production and milestone reminders.</p>
                         <div class="project-actions">
                             <a class="text-link" href="https://github.com/Daniel0701/Discord-Bug-Bot" target="_blank" rel="noopener noreferrer">View GitHub <span aria-hidden="true">↗</span></a>
                         </div>
                     </div>
 
-                    <div class="system-map" aria-label="Discord commands flow through a Cloudflare Worker into a validated Notion task database">
-                        <div class="system-node">Discord<br><small>8 commands</small></div>
+                    <div class="system-map" aria-label="Discord commands and scheduled jobs flow through a Cloudflare Worker into validated Notion trackers">
+                        <div class="system-node">Discord<br><small>11 workflows</small></div>
                         <span class="system-arrow" aria-hidden="true">→</span>
-                        <div class="system-node system-node-accent">Cloudflare Worker<br><small>auth + validation</small></div>
+                        <div class="system-node system-node-accent">Cloudflare Worker<br><small>auth + scheduled jobs</small></div>
                         <span class="system-arrow" aria-hidden="true">→</span>
-                        <div class="system-node">Notion<br><small>task tracker</small></div>
+                        <div class="system-node">Notion<br><small>bugs + milestones</small></div>
                     </div>
 
                     <div class="case-study-details">
                         <div>
                             <h4>The challenge</h4>
-                            <p>Give QA a fast interface without exposing a shared cross-department tracker to malformed data or unsafe actions.</p>
+                            <p>Give QA a fast interface while keeping bug triage, weekly status updates, and milestone follow-through reliable across Discord and shared Notion trackers.</p>
                         </div>
                         <div>
                             <h4>My approach</h4>
-                            <p>I created an API-level boundary with Ed25519 verification, role-based authorization, schema validation, sequential IDs, and deterministic fuzzy search.</p>
+                            <p>I built an API boundary with Ed25519 verification, role-based access, schema validation, deterministic search, report rate limiting, and timezone-aware scheduled jobs.</p>
                         </div>
                         <div>
                             <h4>The result</h4>
-                            <p>Eight production workflows cover bug creation, review, assignment, prioritization, due dates, and completion, backed by 18 Vitest tests.</p>
+                            <p>Eleven command workflows now cover the QA lifecycle and production reporting, while automated reminders target missing updates and upcoming milestones. The system is backed by 34 Vitest tests.</p>
                         </div>
                     </div>
 
                     <ul class="tech-list" aria-label="Technologies used">
-                        <li>TypeScript</li><li>Cloudflare Workers</li><li>Discord API</li><li>Notion API</li><li>Vitest</li><li>PowerShell</li>
+                        <li>TypeScript</li><li>Cloudflare Workers</li><li>Cron Triggers</li><li>Discord API</li><li>Notion API</li><li>Vitest</li>
                     </ul>
                 </article>
 
